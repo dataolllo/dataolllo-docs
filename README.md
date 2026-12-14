@@ -14,6 +14,8 @@ DataOlllo is a desktop app for preparing and analyzing local data without writin
 
 [Download the two sample CSVs and try the same workflow](examples/supplier-csv/README.md). An expected clean output is included so you can check your result.
 
+**[Get the weekly supplier CSV cleanup checklist](examples/supplier-csv/weekly-cleanup-checklist.md)** for row-count checks and a safe way to handle conflicting SKUs.
+
 ## What you can do
 
 - **Inspect and filter:** Open a CSV, explore its columns, and select the rows you need.
